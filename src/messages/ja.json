@@ -1,0 +1,76 @@
+{
+  "brand": {
+    "name": "LUEUR",
+    "tagline": "静寂と輝き"
+  },
+  "nav": {
+    "home": "ホーム",
+    "collections": "コレクション",
+    "story": "物語",
+    "cart": "カート"
+  },
+  "opening": {
+    "enter": "ENTER"
+  },
+  "hero": {
+    "eyebrow": "FINE JEWELRY",
+    "title": "静寂のなかに、\n確かな輝きを。",
+    "subtitle": "天然石と18金が紡ぐ、一生に寄り添う一点。",
+    "cta": "コレクションを見る"
+  },
+  "story": {
+    "eyebrow": "THE BIRTH OF A RING",
+    "title": "一粒の石が、\nひとつのリングになるまで。",
+    "steps": {
+      "stone": "石の起源 — 地球が数億年をかけて育んだ結晶を、一石ずつ選び抜く。",
+      "craft": "職人の技 — 0.1ミリの狂いも許さない、手仕事の地金成形。",
+      "setting": "石留め — 光を最大限に通すため、爪は極限まで細く。",
+      "radiance": "そして、輝きへ。— あなたの指先で、物語は続く。"
+    }
+  },
+  "collection": {
+    "eyebrow": "COLLECTION",
+    "title": "コレクション",
+    "subtitle": "すべて一点一点、職人の手仕事から。",
+    "viewDetail": "詳細を見る"
+  },
+  "product": {
+    "material": "素材",
+    "stone": "天然石",
+    "story": "誕生の物語",
+    "addToCart": "カートに入れる",
+    "added": "追加しました",
+    "from": "参考価格"
+  },
+  "cart": {
+    "title": "ショッピングカート",
+    "empty": "カートは空です。",
+    "subtotal": "小計",
+    "checkout": "レジに進む",
+    "remove": "削除",
+    "continue": "買い物を続ける",
+    "secureNote": "Stripeによる安全な決済。Apple Pay / Google Pay / 各種クレジットカード対応。"
+  },
+  "checkout": {
+    "processing": "決済ページへ移動しています…",
+    "errorTitle": "決済を開始できませんでした",
+    "notConfigured": "Stripeが設定されていません。.env.local に STRIPE_SECRET_KEY を設定してください。"
+  },
+  "success": {
+    "title": "ご購入ありがとうございます",
+    "subtitle": "確認メールに、シリアルナンバー入りの購入証明書（PDF）をお送りします。",
+    "serial": "シリアルナンバー",
+    "orderRef": "ご注文番号",
+    "backHome": "ホームへ戻る"
+  },
+  "footer": {
+    "rights": "無断複製・転載を禁じます。",
+    "concept": "静寂と輝き — Minimal & Radiance",
+    "payments": "対応決済",
+    "language": "言語",
+    "currency": "通貨"
+  },
+  "currency": {
+    "label": "通貨"
+  }
+}

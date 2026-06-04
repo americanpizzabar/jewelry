@@ -1,0 +1,76 @@
+{
+  "brand": {
+    "name": "LUEUR",
+    "tagline": "Minimal & Radiance"
+  },
+  "nav": {
+    "home": "Home",
+    "collections": "Collections",
+    "story": "Story",
+    "cart": "Cart"
+  },
+  "opening": {
+    "enter": "ENTER"
+  },
+  "hero": {
+    "eyebrow": "FINE JEWELRY",
+    "title": "A certain radiance,\nheld in stillness.",
+    "subtitle": "Natural stones and 18K gold, woven into a single piece for a lifetime.",
+    "cta": "View the collection"
+  },
+  "story": {
+    "eyebrow": "THE BIRTH OF A RING",
+    "title": "From a single stone\nto a single ring.",
+    "steps": {
+      "stone": "Origin of the stone — crystals the earth grew over hundreds of millions of years, chosen one by one.",
+      "craft": "The artisan's hand — metalwork shaped by hand, with no tolerance for a tenth of a millimetre.",
+      "setting": "The setting — prongs drawn as fine as possible, to let through the most light.",
+      "radiance": "And then, radiance. — on your hand, the story continues."
+    }
+  },
+  "collection": {
+    "eyebrow": "COLLECTION",
+    "title": "The Collection",
+    "subtitle": "Each piece, one at a time, from the artisan's hand.",
+    "viewDetail": "View detail"
+  },
+  "product": {
+    "material": "Material",
+    "stone": "Natural stone",
+    "story": "The birth story",
+    "addToCart": "Add to cart",
+    "added": "Added",
+    "from": "From"
+  },
+  "cart": {
+    "title": "Shopping cart",
+    "empty": "Your cart is empty.",
+    "subtotal": "Subtotal",
+    "checkout": "Checkout",
+    "remove": "Remove",
+    "continue": "Continue shopping",
+    "secureNote": "Secure payment by Stripe. Apple Pay / Google Pay / major credit cards accepted."
+  },
+  "checkout": {
+    "processing": "Redirecting to secure checkout…",
+    "errorTitle": "Could not start checkout",
+    "notConfigured": "Stripe is not configured. Set STRIPE_SECRET_KEY in .env.local."
+  },
+  "success": {
+    "title": "Thank you for your purchase",
+    "subtitle": "We've emailed you a confirmation with a serialised certificate of purchase (PDF).",
+    "serial": "Serial number",
+    "orderRef": "Order reference",
+    "backHome": "Back to home"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "concept": "Minimal & Radiance — 静寂と輝き",
+    "payments": "Payments",
+    "language": "Language",
+    "currency": "Currency"
+  },
+  "currency": {
+    "label": "Currency"
+  }
+}
